@@ -1,5 +1,5 @@
 # Sistema_Solar_Shaders
-Esta práctica es una extensión y mejora del proyecto original del Sistema Solar, incorporando varios efectos visuales avanzados mediante el uso de shaders personalizados y nuevas texturas:
+Esta práctica es una ampliación del Sistema Solar original, centrada en el uso de shaders para mejorar el realismo visual y aplicar técnicas avanzadas de gráficos por computador.
 
 Shader para el Sol:
 Se ha añadido un shader que genera un efecto dinámico en la superficie del Sol, simulando turbulencias y variaciones de brillo.
@@ -13,3 +13,5 @@ Se ha reemplazado el fondo estático por un shader que genera una nebulosa, apor
 
 Anillos de Saturno con shader personalizado:
 Los anillos se han construido mediante geometría manual y un shader que aplica bandas, ruido y transparencia progresiva, logrando un efecto más realista respecto a la versión original.
+
+Estos shaders han sido desarrollados motivados por la necesidad de mejorar la estética y explorar la capacidad de GLSL dentro de Three.js.
